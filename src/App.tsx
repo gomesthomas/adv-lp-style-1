@@ -1,4 +1,22 @@
 import { useState } from 'react';
+import { motion } from 'motion/react';
+
+const WHATSAPP_URL = "https://wa.me/55319888857549?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida.";
+
+function FadeInSection({ children, id, className = "", delay = 0 }: { children: React.ReactNode, id?: string, className?: string, delay?: number }) {
+  return (
+    <motion.section
+      id={id}
+      initial={{ opacity: 0, y: 30 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: "-50px" }}
+      transition={{ duration: 0.6, delay, ease: "easeOut" }}
+      className={className}
+    >
+      {children}
+    </motion.section>
+  );
+}
 
 function Header() {
   return (
@@ -9,15 +27,20 @@ function Header() {
           <span className="text-xl font-semibold tracking-tight text-slate-900">Advocacia Minimalista</span>
         </div>
         <nav className="hidden md:flex items-center gap-10">
-          <a className="text-sm font-medium text-slate-600 hover:text-primary transition-colors" href="#inicio">Início</a>
-          <a className="text-sm font-medium text-slate-600 hover:text-primary transition-colors" href="#equipe">Equipe</a>
-          <a className="text-sm font-medium text-slate-600 hover:text-primary transition-colors" href="#areas">Áreas</a>
-          <a className="text-sm font-medium text-slate-600 hover:text-primary transition-colors" href="#valores">Valores</a>
-          <a className="text-sm font-medium text-slate-600 hover:text-primary transition-colors" href="#faq">FAQ</a>
+          <a className="text-sm font-medium text-slate-600 hover:text-primary transition-colors duration-300" href="#inicio">Início</a>
+          <a className="text-sm font-medium text-slate-600 hover:text-primary transition-colors duration-300" href="#equipe">Equipe</a>
+          <a className="text-sm font-medium text-slate-600 hover:text-primary transition-colors duration-300" href="#areas">Áreas</a>
+          <a className="text-sm font-medium text-slate-600 hover:text-primary transition-colors duration-300" href="#valores">Valores</a>
+          <a className="text-sm font-medium text-slate-600 hover:text-primary transition-colors duration-300" href="#faq">FAQ</a>
         </nav>
-        <button className="bg-primary text-white px-6 py-2.5 text-sm font-semibold hover:bg-opacity-90 transition-all cursor-pointer">
+        <a 
+          href={WHATSAPP_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="bg-primary text-white px-6 py-2.5 text-sm font-semibold hover:bg-opacity-90 transition-all duration-300 cursor-pointer inline-block rounded-sm"
+        >
           Contato
-        </button>
+        </a>
       </div>
     </header>
   );
@@ -25,7 +48,7 @@ function Header() {
 
 function Hero() {
   return (
-    <section className="px-6 py-12 lg:px-12 lg:py-16 max-w-7xl mx-auto" id="inicio">
+    <FadeInSection className="px-6 py-12 lg:px-12 lg:py-16 max-w-7xl mx-auto" id="inicio">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
         <div className="space-y-8">
           <h1 className="text-5xl lg:text-7xl font-light leading-tight text-slate-900">
@@ -35,23 +58,31 @@ function Hero() {
             Soluções jurídicas estratégicas para proteger seus interesses com total transparência e elegância profissional.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
-            <button className="bg-primary text-white px-8 py-4 text-base font-semibold hover:bg-opacity-90 transition-all cursor-pointer">
+            <a 
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-primary text-white px-8 py-4 text-base font-semibold hover:bg-opacity-90 transition-all duration-300 cursor-pointer inline-block text-center rounded-sm"
+            >
               Agende uma consulta
-            </button>
-            <button className="border border-slate-200 px-8 py-4 text-base font-semibold hover:bg-slate-50 transition-all cursor-pointer">
+            </a>
+            <a 
+              href="#areas"
+              className="border border-slate-200 px-8 py-4 text-base font-semibold hover:bg-slate-50 transition-all duration-300 cursor-pointer inline-block text-center rounded-sm text-slate-700"
+            >
               Saiba mais
-            </button>
+            </a>
           </div>
         </div>
-        <div className="relative aspect-[4/5] bg-slate-100 overflow-hidden">
+        <div className="relative aspect-[4/5] bg-slate-100 overflow-hidden rounded-sm">
           <div 
-            className="absolute inset-0 bg-cover bg-center hover:grayscale-0 transition-all duration-700 opacity-90" 
+            className="absolute inset-0 bg-cover bg-center hover:scale-105 transition-transform duration-1000 opacity-90" 
             style={{ backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuAsfyLrWKe99hc4ov67nHUKaoUsfgO7uUYTxLVZazdJFS_p8P4PL1MUSPXWdP0FpbiOZSuq1PV0th01rdrCZEJeoGy-moitn8i4Sun9YaGiKbv_nFBHGQcEmZPtKMdIQl2Bpue4CyezJosbxtD4zPLycOiBYBkASRQykq_JJxyWigmraRoIlfWchSs_2Ek9pLdim4kCBUpt6B_dRvPTr1t2m3LcO2vYZ4haugCsM4-tkEGBIfV8JxLMRmMXo8BmNCFOn-o-55vXoyke')" }}
             title="Escritório de advocacia ultra-moderno, iluminado e minimalista com amplas janelas e luz natural"
           ></div>
         </div>
       </div>
-    </section>
+    </FadeInSection>
   );
 }
 
@@ -75,7 +106,7 @@ function Team() {
   ];
 
   return (
-    <section className="bg-slate-50 py-24 px-6 lg:px-12" id="equipe">
+    <FadeInSection className="bg-slate-50 py-24 px-6 lg:px-12" id="equipe">
       <div className="max-w-7xl mx-auto">
         <div className="mb-16">
           <h2 className="text-4xl font-light text-slate-900 mb-4">Nossa equipe</h2>
@@ -96,7 +127,7 @@ function Team() {
           ))}
         </div>
       </div>
-    </section>
+    </FadeInSection>
   );
 }
 
@@ -125,7 +156,7 @@ function PracticeAreas() {
   ];
 
   return (
-    <section className="py-24 px-6 lg:px-12 max-w-7xl mx-auto" id="areas">
+    <FadeInSection className="py-24 px-6 lg:px-12 max-w-7xl mx-auto" id="areas">
       <div className="mb-16 text-center">
         <h2 className="text-4xl font-light text-slate-900 mb-4">Áreas de atuação</h2>
         <p className="text-slate-500 max-w-xl mx-auto">Oferecemos suporte jurídico especializado em diversas frentes do direito contemporâneo.</p>
@@ -139,7 +170,7 @@ function PracticeAreas() {
           </div>
         ))}
       </div>
-    </section>
+    </FadeInSection>
   );
 }
 
@@ -163,7 +194,7 @@ function Values() {
   ];
 
   return (
-    <section className="py-24 px-6 lg:px-12 bg-slate-900 text-white" id="valores">
+    <FadeInSection className="py-24 px-6 lg:px-12 bg-slate-900 text-white" id="valores">
       <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
         <div>
           <h2 className="text-4xl font-light mb-8">Nossos valores</h2>
@@ -188,7 +219,7 @@ function Values() {
           ></div>
         </div>
       </div>
-    </section>
+    </FadeInSection>
   );
 }
 
@@ -209,7 +240,7 @@ function Testimonials() {
   ];
 
   return (
-    <section className="py-24 px-6 lg:px-12 max-w-7xl mx-auto">
+    <FadeInSection className="py-24 px-6 lg:px-12 max-w-7xl mx-auto">
       <h2 className="text-4xl font-light text-center text-slate-900 mb-16">Depoimentos</h2>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
         {testimonials.map((t, idx) => (
@@ -219,7 +250,7 @@ function Testimonials() {
           </div>
         ))}
       </div>
-    </section>
+    </FadeInSection>
   );
 }
 
@@ -246,7 +277,7 @@ function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
-    <section className="py-24 px-6 lg:px-12 bg-slate-50" id="faq">
+    <FadeInSection className="py-24 px-6 lg:px-12 bg-slate-50" id="faq">
       <div className="max-w-3xl mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-4xl font-light text-slate-900 mb-4">Perguntas frequentes</h2>
@@ -275,7 +306,7 @@ function FAQ() {
           ))}
         </div>
       </div>
-    </section>
+    </FadeInSection>
   );
 }
 
@@ -330,7 +361,7 @@ function Footer() {
 
 export default function App() {
   return (
-    <div className="relative flex min-h-screen flex-col">
+    <div className="relative flex min-h-screen flex-col bg-white">
       <Header />
       <main className="flex-grow">
         <Hero />
