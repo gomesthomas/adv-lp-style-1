@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 
-const WHATSAPP_URL = "https://wa.me/55319888857549?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida.";
+const WHATSAPP_URL = "https://wa.me/5531988857549?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida.";
 
 function FadeInSection({ children, id, className = "", delay = 0 }: { children: React.ReactNode, id?: string, className?: string, delay?: number }) {
   return (
