@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 
 function Header() {
   return (
@@ -341,6 +342,7 @@ export default function App() {
         <FAQ />
       </main>
       <Footer />
+      <Analytics />
     </div>
   );
 }
