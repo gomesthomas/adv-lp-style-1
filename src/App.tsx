@@ -25,7 +25,7 @@ function Header() {
 
 function Hero() {
   return (
-    <section className="px-6 py-20 lg:px-12 lg:py-32 max-w-7xl mx-auto" id="inicio">
+    <section className="px-6 py-12 lg:px-12 lg:py-16 max-w-7xl mx-auto" id="inicio">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
         <div className="space-y-8">
           <h1 className="text-5xl lg:text-7xl font-light leading-tight text-slate-900">
