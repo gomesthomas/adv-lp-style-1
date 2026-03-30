@@ -141,6 +141,11 @@ function Team() {
 function PracticeAreas() {
   const areas = [
     {
+      icon: "work",
+      title: "Direito trabalhista",
+      desc: "Atuação dedicada na defesa e garantia dos direitos nas relações de trabalho."
+    },
+    {
       icon: "corporate_fare",
       title: "Direito corporativo",
       desc: "Assessoria estratégica para empresas de todos os portes."
@@ -154,11 +159,6 @@ function PracticeAreas() {
       icon: "account_balance",
       title: "Direito tributário",
       desc: "Planejamento e defesa em questões fiscais complexas."
-    },
-    {
-      icon: "gavel",
-      title: "Contencioso cível",
-      desc: "Representação técnica em processos de natureza civil."
     }
   ];
 
@@ -357,7 +357,7 @@ function Footer() {
           </div>
         </div>
         <div className="pt-8 border-t border-slate-100 text-center text-xs text-slate-400">
-          © 2024 Advocacia Minimalista. Todos os direitos reservados. OAB/SP 000.000.
+          © 2024 Louzada & Sousa. Todos os direitos reservados. OAB/SP 000.000.
         </div>
       </div>
     </footer>
