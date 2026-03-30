@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
 
-const WHATSAPP_URL = "https://wa.me/5531988857549?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida.";
+//const WHATSAPP_URL = "https://wa.me/5531995982410?text=";
+const WHATSAPP_URL = "https://wa.me/message/ZTFJATTNKIECP1";
 
 function FadeInSection({ children, id, className = "", delay = 0 }: { children: React.ReactNode, id?: string, className?: string, delay?: number }) {
   return (
@@ -23,7 +24,7 @@ function Header() {
     <header className="sticky top-0 z-50 w-full border-b border-slate-100 bg-white/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-12">
         <div className="flex items-center gap-2">
-          <img src="/logo.png" alt="Advocacia Minimalista" className="h-10 w-auto" />
+          <img src="/logo.svg" alt="Louzada & Sousa" className="h-8 md:h-10 w-auto transition-all" />
         </div>
         <nav className="hidden md:flex items-center gap-10">
           <a className="text-sm font-medium text-slate-600 hover:text-primary transition-colors duration-300" href="#inicio">Início</a>
@@ -296,7 +297,7 @@ function FAQ() {
                 className="w-full flex justify-between items-center cursor-pointer text-left"
                 onClick={() => setOpenIndex(openIndex === index ? null : index)}
               >
-                <h3 className="text-lg font-medium text-[#29171E]">{faq.question}</h3>
+                <h3 className="text-lg font-medium text-[#29171E]" style={{ fontFamily: "var(--font-display)" }}>{faq.question}</h3>
                 <span className={`material-symbols-outlined text-slate-400 group-hover:text-primary transition-transform duration-300 ${openIndex === index ? 'rotate-45' : ''}`}>
                   add
                 </span>
@@ -323,7 +324,7 @@ function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center gap-2 mb-6">
-              <img src="/logo.png" alt="Advocacia Minimalista" className="h-12 w-auto" />
+              <img src="/logo.svg" alt="Louzada & Sousa" className="h-12 w-auto" />
             </div>
             <p className="text-slate-500 max-w-sm mb-6">
               Comprometidos com a excelência jurídica e a defesa intransigente dos direitos de nossos clientes.
@@ -340,11 +341,19 @@ function Footer() {
           <div>
             <h4 className="font-semibold text-[#29171E] mb-6">Localização</h4>
             <p className="text-sm text-slate-500 leading-relaxed mb-4">
-              Av. Paulista, 1000, 15º andar<br />
-              Bela Vista, São Paulo - SP
+              R. Dilermano Réis, 775 - A <br />
+              Ideal, Ipatinga - MG
             </p>
             <p className="text-sm text-slate-500">contato@advminimalista.com.br</p>
-            <p className="text-sm text-slate-500">+55 (11) 3344-5566</p>
+            <p className="text-sm text-slate-500 mb-4">(31) 99598-2410</p>
+            <a
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-primary text-white px-6 py-2.5 text-sm font-semibold hover:bg-opacity-90 transition-all duration-300 cursor-pointer inline-block rounded-sm"
+            >
+              Fale Conosco
+            </a>
           </div>
         </div>
         <div className="pt-8 border-t border-slate-100 text-center text-xs text-slate-400">
