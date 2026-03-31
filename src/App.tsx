@@ -1,5 +1,7 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
+import { Analytics } from '@vercel/analytics/next';
+
 
 //const WHATSAPP_URL = "https://wa.me/5531995982410?text=";
 const WHATSAPP_URL = "https://wa.me/message/ZTFJATTNKIECP1";
@@ -368,6 +370,7 @@ export default function App() {
   return (
     <div className="relative flex min-h-screen flex-col bg-white">
       <Header />
+      <Analytics />
       <main className="flex-grow">
         <Hero />
         <Team />
