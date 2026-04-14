@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
 import { Analytics } from '@vercel/analytics/react';
+import { Instagram } from 'lucide-react';
 
 
 //const WHATSAPP_URL = "https://wa.me/5531995982410?text=";
@@ -233,31 +234,25 @@ function Values() {
 }
 
 function Testimonials() {
-  const testimonials = [
-    {
-      quote: "A clareza com que o Dr. Roberto explicou meu caso me trouxe a segurança que eu precisava para tomar a melhor decisão.",
-      author: "Marina Fernandes, CEO"
-    },
-    {
-      quote: "Profissionais extremamente competentes e atenciosos. Resolveram uma questão societária complexa em tempo recorde.",
-      author: "Ricardo Menezes, Empresário"
-    },
-    {
-      quote: "O atendimento humanizado e o foco nos resultados fazem deste escritório a minha primeira escolha em assessoria jurídica.",
-      author: "Ana Paula Souza, Arquiteta"
-    }
-  ];
-
   return (
-    <FadeInSection className="py-24 px-6 lg:px-12 max-w-7xl mx-auto">
-      <h2 className="text-4xl font-light text-center text-[#29171E] mb-16">Depoimentos</h2>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
-        {testimonials.map((t, idx) => (
-          <div key={idx} className="italic text-slate-600 border-l-2 border-primary pl-8 py-4">
-            <p className="mb-6 leading-relaxed">"{t.quote}"</p>
-            <cite className="not-italic font-semibold text-[#29171E]">— {t.author}</cite>
+    <FadeInSection className="py-24 px-6 lg:px-12 bg-slate-50/50">
+      <div className="max-w-7xl mx-auto">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl font-light text-[#29171E] mb-4">O que dizem sobre nós</h2>
+          <div className="flex items-center justify-center gap-2 text-slate-600">
+            <span>Avaliações reais de nossos clientes no</span>
+            <span className="font-semibold flex items-center gap-1">
+              <span className="text-blue-500">G</span>
+              <span className="text-red-500">o</span>
+              <span className="text-yellow-500">o</span>
+              <span className="text-blue-500">g</span>
+              <span className="text-green-500">l</span>
+              <span className="text-red-500">e</span>
+            </span>
           </div>
-        ))}
+        </div>
+        {/* Elfsight Google Reviews Widget */}
+        <div className="elfsight-app-da3b67f2-6b6c-41fe-840f-5006e2f8379e" data-elfsight-app-lazy=""></div>
       </div>
     </FadeInSection>
   );
@@ -332,11 +327,8 @@ function Footer() {
               Comprometidos com a excelência jurídica e a defesa intransigente dos direitos de nossos clientes.
             </p>
             <div className="flex gap-4">
-              <a className="w-10 h-10 border border-slate-200 flex items-center justify-center text-slate-400 hover:text-primary hover:border-primary transition-all" href="#">
-                <span className="material-symbols-outlined text-xl">share</span>
-              </a>
-              <a className="w-10 h-10 border border-slate-200 flex items-center justify-center text-slate-400 hover:text-primary hover:border-primary transition-all" href="#">
-                <span className="material-symbols-outlined text-xl">alternate_email</span>
+              <a className="w-10 h-10 border border-slate-200 flex items-center justify-center text-slate-400 hover:text-primary hover:border-primary transition-all" href="https://www.instagram.com/louzada.sousa_adv/" target="_blank">
+                <Instagram className="w-5 h-5" />
               </a>
             </div>
           </div>
@@ -346,7 +338,7 @@ function Footer() {
               R. Dilermano Réis, 775 - A <br />
               Ideal, Ipatinga - MG
             </p>
-            <p className="text-sm text-slate-500">contato@advminimalista.com.br</p>
+            <p className="text-sm text-slate-500">louzadaesousa@gmail.com</p>
             <p className="text-sm text-slate-500 mb-4">(31) 99598-2410</p>
             <a
               href={WHATSAPP_URL}
