@@ -30,7 +30,7 @@ function Header() {
           <img src="/logo.svg" alt="Louzada & Sousa" className="h-8 md:h-10 w-auto transition-all" />
         </div>
         <nav className="hidden md:flex items-center gap-10">
-          <a className="text-sm font-medium text-slate-600 hover:text-primary transition-colors duration-300" href="#inicio">Início</a>
+          <a className="text-sm font-medium text-slate-600 hover:text-primary transition-colors duration-300" href="#inicio">Início asdasdadas</a>
           <a className="text-sm font-medium text-slate-600 hover:text-primary transition-colors duration-300" href="#equipe">Equipe</a>
           <a className="text-sm font-medium text-slate-600 hover:text-primary transition-colors duration-300" href="#areas">Áreas</a>
           <a className="text-sm font-medium text-slate-600 hover:text-primary transition-colors duration-300" href="#valores">Nossos Valores</a>
