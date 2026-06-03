@@ -54,7 +54,7 @@ function Hero() {
     <FadeInSection className="px-6 py-12 lg:px-12 lg:py-16 max-w-7xl mx-auto" id="inicio">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
         <div className="space-y-8">
-          <h1 className="text-5xl lg:text-7xl font-light leading-tight text-[#29171E]">
+          <h1 className="text-5xl lg:text-7xl font-bold text-[#29171E]">
             Justiça com clareza e dedicação.
           </h1>
           <p className="text-lg text-slate-500 max-w-md leading-relaxed">
@@ -79,9 +79,9 @@ function Hero() {
         </div>
         <div className="relative aspect-[4/5] bg-slate-100 overflow-hidden rounded-sm">
           <div
-            className="absolute inset-0 bg-cover bg-center hover:scale-105 transition-transform duration-1000 opacity-90"
-            style={{ backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuAsfyLrWKe99hc4ov67nHUKaoUsfgO7uUYTxLVZazdJFS_p8P4PL1MUSPXWdP0FpbiOZSuq1PV0th01rdrCZEJeoGy-moitn8i4Sun9YaGiKbv_nFBHGQcEmZPtKMdIQl2Bpue4CyezJosbxtD4zPLycOiBYBkASRQykq_JJxyWigmraRoIlfWchSs_2Ek9pLdim4kCBUpt6B_dRvPTr1t2m3LcO2vYZ4haugCsM4-tkEGBIfV8JxLMRmMXo8BmNCFOn-o-55vXoyke')" }}
-            title="Escritório de advocacia ultra-moderno, iluminado e minimalista com amplas janelas e luz natural"
+            className="absolute inset-0 bg-cover bg-center hover:scale-105 transition-transform duration-1000"
+            style={{ backgroundImage: "url('/hero-image.png')" }}
+            title="Juntas, as advogadas Lívia e Rayane, que representam o escritório Louzada e Sousa"
           ></div>
         </div>
       </div>
@@ -150,8 +150,8 @@ function PracticeAreas() {
     },
     {
       icon: "corporate_fare",
-      title: "Direito corporativo",
-      desc: "Assessoria estratégica para empresas de todos os portes."
+      title: "Direito previdenciário",
+      desc: "Atuação em aposentadorias, revisões e benefícios do INSS, incluindo aposentadoria especial, rural, benefícios por incapacidade, pensão por morte e BPC/LOAS."
     },
     {
       icon: "family_restroom",
