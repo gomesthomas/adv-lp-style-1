@@ -224,8 +224,8 @@ function Values() {
         </div>
         <div className="aspect-square bg-[#1b0f13] relative">
           <div
-            className="absolute inset-0 bg-cover bg-center opacity-60 grayscale"
-            style={{ backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuAqt6DdwguXH13HQ_U4hPmUYSxMqA9wDiUPo1B3WxOwZaRnqc04Gm5xRCaW9LEQWKltUKMnSfO_1SLpQOnqYN9-3PgbUr15B-uaE7Kj9JWPAt3hqJGfATMLeg36h9I4fWR6d7_rJWuZNdgawFmtSt98HCIBIA1VS7rowiPJTbFIlRThofD7imIZfmMIbHT14ktij-EghAiCzm0g1s22c319KQbbU2tCpFrhsZOvZh7BQambVLbBpau2-XxAeJs_SjlXDNQnEQ0-IhS9')" }}
+            className="absolute inset-0 bg-cover bg-top"
+            style={{ backgroundImage: "url('/mission.jpeg')" }}
           ></div>
         </div>
       </div>
