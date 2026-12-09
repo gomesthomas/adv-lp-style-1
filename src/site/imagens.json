@@ -1,0 +1,47 @@
+{
+  "hero": {
+    "largura": 1200,
+    "altura": 1591,
+    "larguras": [
+      480,
+      720,
+      960,
+      1200
+    ]
+  },
+  "livia-louzada": {
+    "largura": 1066,
+    "altura": 1600,
+    "larguras": [
+      400,
+      600,
+      800
+    ]
+  },
+  "rayane-de-sousa": {
+    "largura": 1066,
+    "altura": 1600,
+    "larguras": [
+      400,
+      600,
+      800
+    ]
+  },
+  "igor-oliveira": {
+    "largura": 1080,
+    "altura": 1440,
+    "larguras": [
+      400,
+      600,
+      800
+    ]
+  },
+  "missao": {
+    "largura": 596,
+    "altura": 851,
+    "larguras": [
+      400,
+      596
+    ]
+  }
+}

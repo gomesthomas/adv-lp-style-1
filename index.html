@@ -1,59 +1,27 @@
 <!doctype html>
-<html lang="pt-br" class="scroll-smooth">
+<html lang="pt-BR" class="scroll-smooth">
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description"
-    content="Louzada & Sousa: Advogados Especialistas em Direitos Trabalhistas. Atuação dedicada na defesa e garantia dos direitos nas relações de trabalho. Agende já uma consulta." />
-
-  <!-- Open Graph / Meta Social -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://louzadaesousa.com.br/" />
-  <meta property="og:title" content="Louzada & Sousa | Advogados Especialistas em Direitos Trabalhistas" />
-  <meta property="og:description"
-    content="Atuação dedicada na defesa e garantia dos direitos trabalhistas. Soluções jurídicas estratégicas e transparentes." />
-  <meta property="og:image" content="https://louzadaesousa.com.br/logo.png" />
-
-  <!-- Canonical -->
-  <link rel="canonical" href="https://louzadaesousa.com.br/" />
-
-  <title>Louzada & Sousa | Advogados Especialistas em Direitos Trabalhistas</title>
-
+  <meta name="theme-color" content="#29171E" />
+  <!--app-head-->
+  <link rel="icon" type="image/svg+xml" href="/logo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
     rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
-    rel="stylesheet" />
-  <script src="https://elfsightcdn.com/platform.js" async></script>
-
-  <!-- Schema Markup JSON-LD -->
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "LegalService",
-      "name": "Louzada & Sousa Advogados",
-      "image": "https://louzadaesousa.com.br/logo.png",
-      "url": "https://louzadaesousa.com.br/",
-      "telephone": "+5531995982410",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "R. Dilermano Réis, 775 - A",
-        "addressLocality": "Ipatinga",
-        "addressRegion": "MG",
-        "addressCountry": "BR"
-      },
-      "description": "Advogados Especialistas em Direitos Trabalhistas.",
-      "sameAs": []
-    }
-    </script>
+  <script>
+    // Ativa a animação de entrada só quando o JavaScript do site carrega.
+    document.documentElement.classList.add('js');
+    setTimeout(function () { if (!window.__lsPronto) document.documentElement.classList.remove('js'); }, 3000);
+  </script>
+  <script type="module" src="/src/client.ts"></script>
 </head>
 
 <body class="bg-white text-slate-900 antialiased" style="color-scheme: light;">
-  <div id="root"></div>
-  <script type="module" src="/src/main.tsx"></script>
+  <div id="app"><!--app-html--></div>
 </body>
 
 </html>

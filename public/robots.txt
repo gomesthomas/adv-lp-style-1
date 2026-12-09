@@ -1,4 +1,14 @@
+# Louzada & Sousa Advocacia — www.louzadaesousa.com.br
+# O site é inteiramente público: não há painel ou área restrita.
+
+# Robô de pesquisa da OpenAI (ChatGPT Search)
+User-agent: OAI-SearchBot
+Allow: /
+
+# Demais robôs (Googlebot, Bingbot e outros)
+# Observação: o GPTBot (treinamento de modelos da OpenAI) segue esta regra geral.
+# Bloqueá-lo ou liberá-lo explicitamente é decisão do escritório (Plano técnico, item 2).
 User-agent: *
 Allow: /
 
-Sitemap: https://louzadaesousa.com.br/sitemap.xml
+Sitemap: https://www.louzadaesousa.com.br/sitemap.xml
